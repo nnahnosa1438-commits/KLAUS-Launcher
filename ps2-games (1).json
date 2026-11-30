@@ -1,0 +1,200 @@
+{
+  "version": "1.1",
+  "lastUpdated": "2026-11-29",
+  "games": [
+    {
+      "id": "ps2_gta_san_andreas",
+      "title": "Grand Theft Auto: San Andreas",
+      "coverUrl": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SCUS-97351.jpg",
+      "description": "Follow CJ's journey across the state of San Andreas — Los Santos, San Fierro, and Las Venturas. The biggest GTA world on PS2.",
+      "genre": "Action / Open World",
+      "year": 2004,
+      "downloadPageUrl": "https://cdromance.org/ps2-iso/grand-theft-auto-san-andreas-usa/",
+      "directDownloadUrl": "https://myrient.erista.me/files/Redump/Sony%20-%20PlayStation%202/Grand%20Theft%20Auto%20-%20San%20Andreas%20(USA).zip"
+    },
+    {
+      "id": "ps2_gta_vice_city",
+      "title": "Grand Theft Auto: Vice City",
+      "coverUrl": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SCUS-97102.jpg",
+      "description": "1986 Miami. Tommy Vercetti rises through the criminal underworld of Vice City in this neon-drenched open world classic.",
+      "genre": "Action / Open World",
+      "year": 2002,
+      "downloadPageUrl": "https://cdromance.org/ps2-iso/grand-theft-auto-vice-city-usa/",
+      "directDownloadUrl": "https://myrient.erista.me/files/Redump/Sony%20-%20PlayStation%202/Grand%20Theft%20Auto%20-%20Vice%20City%20(USA).zip"
+    },
+    {
+      "id": "ps2_gta_3",
+      "title": "Grand Theft Auto III",
+      "coverUrl": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SCUS-97088.jpg",
+      "description": "The game that changed everything. Liberty City in 3D for the first time. The original open-world crime epic.",
+      "genre": "Action / Open World",
+      "year": 2001,
+      "downloadPageUrl": "https://cdromance.org/ps2-iso/grand-theft-auto-iii-usa/",
+      "directDownloadUrl": "https://myrient.erista.me/files/Redump/Sony%20-%20PlayStation%202/Grand%20Theft%20Auto%20III%20(USA).zip"
+    },
+    {
+      "id": "ps2_crash_wrath_of_cortex",
+      "title": "Crash Bandicoot: The Wrath of Cortex",
+      "coverUrl": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SCUS-97117.jpg",
+      "description": "Crash's first PS2 adventure. Neo Cortex unleashes a new superweapon — a bandicoot must stop him. Classic platforming action.",
+      "genre": "Platformer",
+      "year": 2001,
+      "downloadPageUrl": "https://cdromance.org/ps2-iso/crash-bandicoot-the-wrath-of-cortex-usa/",
+      "directDownloadUrl": "https://myrient.erista.me/files/Redump/Sony%20-%20PlayStation%202/Crash%20Bandicoot%20-%20The%20Wrath%20of%20Cortex%20(USA).zip"
+    },
+    {
+      "id": "ps2_crash_twinsanity",
+      "title": "Crash Twinsanity",
+      "coverUrl": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SCUS-97465.jpg",
+      "description": "Crash and Dr. Cortex must team up against an alien threat. The most creative and chaotic Crash game on PS2.",
+      "genre": "Platformer",
+      "year": 2004,
+      "downloadPageUrl": "https://cdromance.org/ps2-iso/crash-twinsanity-usa/",
+      "directDownloadUrl": "https://myrient.erista.me/files/Redump/Sony%20-%20PlayStation%202/Crash%20Twinsanity%20(USA).zip"
+    },
+    {
+      "id": "ps2_crash_nitro_kart",
+      "title": "Crash Nitro Kart",
+      "coverUrl": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SCUS-97309.jpg",
+      "description": "Crash Bandicoot hits the race track. Fast kart racing with the whole Crash crew across alien planets.",
+      "genre": "Racing",
+      "year": 2003,
+      "downloadPageUrl": "https://cdromance.org/ps2-iso/crash-nitro-kart-usa/"
+    },
+    {
+      "id": "ps2_crash_tag_team_racing",
+      "title": "Crash Tag Team Racing",
+      "coverUrl": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SCUS-97501.jpg",
+      "description": "Crash races through wacky theme park worlds. Features vehicle clashing — merge two cars into one powerful ride.",
+      "genre": "Racing",
+      "year": 2005,
+      "downloadPageUrl": "https://cdromance.org/ps2-iso/crash-tag-team-racing-usa/"
+    },
+    {
+      "id": "ps2_crash_of_the_titans",
+      "title": "Crash of the Titans",
+      "coverUrl": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SCUS-97700.jpg",
+      "description": "Crash gains the power to hijack and control enemy titans. A brawler-platformer hybrid with big, bold gameplay.",
+      "genre": "Platformer / Brawler",
+      "year": 2007,
+      "downloadPageUrl": "https://cdromance.org/ps2-iso/crash-of-the-titans-usa/",
+      "directDownloadUrl": "https://archive.org/download/retro-ps2/Crash%20of%20the%20Titans.iso"
+    },
+    {
+      "id": "ps2_manhunt",
+      "title": "Manhunt",
+      "coverUrl": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SCUS-97282.jpg",
+      "description": "A brutal stealth-action game by Rockstar. Survive a horrific snuff film scenario — execute enemies to escape.",
+      "genre": "Stealth / Horror",
+      "year": 2003,
+      "downloadPageUrl": "https://cdromance.org/ps2-iso/manhunt-usa/",
+      "directDownloadUrl": "https://myrient.erista.me/files/Redump/Sony%20-%20PlayStation%202/Manhunt%20(USA).zip"
+    },
+    {
+      "id": "ps1_pepsiman",
+      "title": "Pepsiman",
+      "coverUrl": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLPS-01789.jpg",
+      "description": "Japan's most legendary runner game. Sprint through city streets as Pepsiman delivering cold Pepsi to thirsty people. Pure cult classic.",
+      "genre": "Runner / Action",
+      "year": 1999,
+      "downloadPageUrl": "https://cdromance.org/ps1-iso/pepsiman-japan/"
+    },
+    {
+      "id": "ps2_god_of_war",
+      "title": "God of War",
+      "coverUrl": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SCUS-97399.jpg",
+      "description": "Kratos, the Ghost of Sparta, tears through Greek mythology with brutal combo combat. One of the greatest PS2 games ever made.",
+      "genre": "Action / Hack and Slash",
+      "year": 2005,
+      "downloadPageUrl": "https://cdromance.org/ps2-iso/god-of-war-usa/",
+      "directDownloadUrl": "https://myrient.erista.me/files/Redump/Sony%20-%20PlayStation%202/God%20of%20War%20(USA).zip"
+    },
+    {
+      "id": "ps2_god_of_war_2",
+      "title": "God of War II",
+      "coverUrl": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SCUS-97506.jpg",
+      "description": "Kratos ascends to God of War only to be betrayed by Zeus. Epic scale, brutal combat, and jaw-dropping set pieces.",
+      "genre": "Action / Hack and Slash",
+      "year": 2007,
+      "downloadPageUrl": "https://cdromance.org/ps2-iso/god-of-war-ii-usa/",
+      "directDownloadUrl": "https://myrient.erista.me/files/Redump/Sony%20-%20PlayStation%202/God%20of%20War%20II%20(USA).zip"
+    },
+    {
+      "id": "ps2_shadow_of_the_colossus",
+      "title": "Shadow of the Colossus",
+      "coverUrl": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SCUS-97472.jpg",
+      "description": "Journey through a vast forbidden land and slay 16 massive colossi to resurrect a lost girl. A masterpiece of game design.",
+      "genre": "Action / Adventure",
+      "year": 2005,
+      "downloadPageUrl": "https://cdromance.org/ps2-iso/shadow-of-the-colossus-usa/",
+      "directDownloadUrl": "https://myrient.erista.me/files/Redump/Sony%20-%20PlayStation%202/Shadow%20of%20the%20Colossus%20(USA).zip"
+    },
+    {
+      "id": "ps2_ico",
+      "title": "ICO",
+      "coverUrl": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SCUS-97113.jpg",
+      "description": "A boy with horns rescues a girl from a dark castle. Puzzle-platforming poetry. The game that proved games are art.",
+      "genre": "Puzzle / Adventure",
+      "year": 2001,
+      "downloadPageUrl": "https://cdromance.org/ps2-iso/ico-usa/",
+      "directDownloadUrl": "https://myrient.erista.me/files/Redump/Sony%20-%20PlayStation%202/Ico%20(USA).zip"
+    },
+    {
+      "id": "ps2_mgs2",
+      "title": "Metal Gear Solid 2: Sons of Liberty",
+      "coverUrl": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-20108.jpg",
+      "description": "Raiden infiltrates a hijacked offshore facility. Tactical espionage action at its most complex. Kojima at his peak.",
+      "genre": "Stealth / Action",
+      "year": 2001,
+      "downloadPageUrl": "https://cdromance.org/ps2-iso/metal-gear-solid-2-sons-of-liberty-usa/",
+      "directDownloadUrl": "https://myrient.erista.me/files/Redump/Sony%20-%20PlayStation%202/Metal%20Gear%20Solid%202%20-%20Sons%20of%20Liberty%20(USA).zip"
+    },
+    {
+      "id": "ps2_mgs3",
+      "title": "Metal Gear Solid 3: Snake Eater",
+      "coverUrl": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-20915.jpg",
+      "description": "Cold War jungle survival. Naked Snake must eliminate his mentor The Boss. The most emotional story in the series.",
+      "genre": "Stealth / Action",
+      "year": 2004,
+      "downloadPageUrl": "https://cdromance.org/ps2-iso/metal-gear-solid-3-snake-eater-usa/",
+      "directDownloadUrl": "https://myrient.erista.me/files/Redump/Sony%20-%20PlayStation%202/Metal%20Gear%20Solid%203%20-%20Snake%20Eater%20(USA).zip"
+    },
+    {
+      "id": "ps2_kingdom_hearts",
+      "title": "Kingdom Hearts",
+      "coverUrl": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-20370.jpg",
+      "description": "Sora, Donald, and Goofy travel across Disney worlds to stop the Heartless. The legendary action-RPG crossover.",
+      "genre": "Action RPG",
+      "year": 2002,
+      "downloadPageUrl": "https://cdromance.org/ps2-iso/kingdom-hearts-usa/"
+    },
+    {
+      "id": "ps2_devil_may_cry",
+      "title": "Devil May Cry",
+      "coverUrl": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-20216.jpg",
+      "description": "Dante, the half-demon hunter, stylishly destroys demons with guns and a massive sword. The birth of a legendary series.",
+      "genre": "Action / Hack and Slash",
+      "year": 2001,
+      "downloadPageUrl": "https://cdromance.org/ps2-iso/devil-may-cry-usa/"
+    },
+    {
+      "id": "ps2_tekken_5",
+      "title": "Tekken 5",
+      "coverUrl": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-21059.jpg",
+      "description": "The best Tekken on PS2. King of Iron Fist Tournament 5 with a massive roster, Arcade History mode, and silky smooth combat.",
+      "genre": "Fighting",
+      "year": 2004,
+      "downloadPageUrl": "https://cdromance.org/ps2-iso/tekken-5-usa/",
+      "directDownloadUrl": "https://myrient.erista.me/files/Redump/Sony%20-%20PlayStation%202/Tekken%205%20(USA).zip"
+    },
+    {
+      "id": "ps2_final_fantasy_x",
+      "title": "Final Fantasy X",
+      "coverUrl": "https://raw.githubusercontent.com/xlenore/ps2-covers/main/covers/default/SLUS-20312.jpg",
+      "description": "Tidus and Yuna's journey across Spira. Fully voiced, emotionally devastating, with the legendary Sphere Grid system.",
+      "genre": "RPG",
+      "year": 2001,
+      "downloadPageUrl": "https://cdromance.org/ps2-iso/final-fantasy-x-usa/"
+    }
+  ]
+}
